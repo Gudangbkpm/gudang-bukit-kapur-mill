@@ -1,0 +1,14 @@
+
+{
+  "id": "./",
+  "name": "Gudang Bukit Kapur Mill",
+  "short_name": "Gudang BKM",
+  "description": "Aplikasi PWA Terintegrasi Sistem Operasional Gudang Bukit Kapur Mill.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F6F3",
+  "theme_color": "#145B3B"
+}
