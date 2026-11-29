@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#145B3B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Gudang BKM">
+
+  <title>Gudang Bukit Kapur Mill</title>
+  <link rel="manifest" href="./manifest.json">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #F2F6F3;
+      color: #173D2B;
+      min-height: 100vh;
+    }
+
+    .header {
+      background: #145B3B;
+      color: white;
+      padding: 25px 20px 30px;
+      border-radius: 0 0 25px 25px;
+      box-shadow: 0 5px 16px #145B3B25;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      background: #FFFFFF22;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-size: 27px;
+    }
+
+    .brand-name {
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .brand-subtitle {
+      font-size: 10px;
+      color: #D1FAE5;
+      letter-spacing: 1px;
+      margin-top: 3px;
+    }
+
+    .welcome {
+      margin-top: 34px;
+    }
+
+    .welcome h1 {
+      font-size: 27px;
+      margin-bottom: 8px;
+    }
+
+    .welcome p {
+      color: #E0F2E9;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    main {
+      max-width: 650px;
+      margin: auto;
+      padding: 25px 17px 30px;
+    }
+
+    .section-title {
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 17px;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .menu-card {
+      min-height: 155px;
+      padding: 17px 14px 13px;
+      border-radius: 17px;
+      color: white;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 5px 12px #00000012;
+      transition: transform .15s ease;
+    }
+
+    .menu-card:active {
+      transform: scale(.97);
+    }
+
+    .warehouse { background: #087A45; }
+    .assistant { background: #2456C5; }
+    .upload { background: #C66A0A; }
+    .check { background: #6935A8; }
+
+    .menu-icon {
+      width: 47px;
+      height: 47px;
+      background: #FFFFFF25;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 26px;
+    }
+
+    .menu-card h2 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-top: 15px;
+    }
+
+    .menu-card p {
+      font-size: 11px;
+      margin-top: 5px;
+      line-height: 1.4;
+      color: #FFFFFFE8;
+    }
+
+    .arrow {
+      text-align: right;
+      font-size: 22px;
+      line-height: 1;
+      margin-top: 8px;
+    }
+
+    .info {
+      background: white;
+      margin-top: 22px;
+      padding: 17px;
+      border-radius: 13px;
+      box-shadow: 0 3px 12px #00000008;
+    }
+
+    .info-title {
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .info p {
+      color: #64748B;
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      color: #718078;
+      font-size: 10px;
+      letter-spacing: 1px;
+      padding: 22px 10px;
+    }
+
+    @media (min-width: 600px) {
+      main {
+        padding-top: 32px;
+      }
+
+      .menu-card {
+        min-height: 175px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="brand-icon">🏭</div>
+      <div>
+        <div class="brand-name">GUDANG BUKIT KAPUR MILL</div>
+        <div class="brand-subtitle">INTEGRATED WAREHOUSE SYSTEM</div>
+      </div>
+    </div>
+
+    <div class="welcome">
+      <h1>Selamat Datang!</h1>
+      <p>Pilih aplikasi untuk memulai pekerjaan Anda.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="section-title">MENU APLIKASI</div>
+
+    <div class="menu-grid">
+
+      <a class="menu-card warehouse"
+         href="https://script.google.com/macros/s/AKfycby4wnx2Q52yzco2I5V5xBwE8ba3CnCpIsak2ogjdNDqrXuIa1xozTzG9O1XZW4IdGK0dg/exec">
+        <div>
+          <div class="menu-icon">📦</div>
+          <h2>WEB GUDANG</h2>
+          <p>Barang Masuk & Keluar</p>
+        </div>
+        <div class="arrow">↗</div>
+      </a>
+
+      <a class="menu-card assistant"
+         href="https://script.google.com/macros/s/AKfycbwK1DgDcloXox33KKXgoLmV2Xd-kuyjzCBCaYNB7ZQkcc0_hH6lit_kECZHmcwmDgLdqQ/exec">
+        <div>
+          <div class="menu-icon">📋</div>
+          <h2>WEB ASISTEN</h2>
+          <p>Pemeriksaan AST</p>
+        </div>
+        <div class="arrow">↗</div>
+      </a>
+
+      <a class="menu-card upload"
+         href="https://script.google.com/macros/s/AKfycbx4CbLLb667OODp5nv_TJQdQQsspJyQyWKdf69mLj0LGCnEHCRwakKKAQvgMk-fADr-/exec?page=upload&utm">
+        <div>
+          <div class="menu-icon">📷</div>
+          <h2>WEB UPLOAD</h2>
+          <p>Upload Foto & Dokumen</p>
+        </div>
+        <div class="arrow">↗</div>
+      </a>
+
+      <a class="menu-card check"
+         href="https://script.google.com/macros/s/AKfycbx4CbLLb667OODp5nv_TJQdQQsspJyQyWKdf69mLj0LGCnEHCRwakKKAQvgMk-fADr-/exec?page=check">
+        <div>
+          <div class="menu-icon">🔍</div>
+          <h2>WEB CEK</h2>
+          <p>Pemeriksaan Dokumen</p>
+        </div>
+        <div class="arrow">↗</div>
+      </a>
+
+    </div>
+
+    <section class="info">
+      <div class="info-title">🛡️ Sistem Operasional Gudang</div>
+      <p>
+        Satu aplikasi untuk mendukung seluruh kegiatan
+        operasional Gudang Bukit Kapur Mill.
+      </p>
+    </section>
+
+    <footer>
+      BUKIT KAPUR MILL · WAREHOUSE SYSTEM
+    </footer>
+  </main>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+          .catch(error => console.log("Service Worker:", error));
+      });
+    }
+  </script>
+
+</body>
+</html>
